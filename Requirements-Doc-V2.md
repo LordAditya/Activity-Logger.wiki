@@ -1,0 +1,1 @@
+### Welcome to Activity Logger project. This project fulfils the following requirements -:
