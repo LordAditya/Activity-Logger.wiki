@@ -2,10 +2,7 @@
 This document gives the details of the software design for the framework.
 
 This Framework consists of 9 pages namely:
-    * RegisterPage. 
-    * Login Page.
-    * User Home Page. 
-    * Project Page.
+1. Register Page
 
 ## Register Page
 ### To add new user  
