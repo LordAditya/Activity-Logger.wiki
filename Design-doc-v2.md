@@ -3,7 +3,14 @@ This document gives the details of the software design for the framework.
 
 This Framework consists of 9 pages namely:
 1. Register Page
-
+2. Login Page
+3. User Home Page
+4. All Projects Page
+5. Project Page
+6. Calendar Page
+7. My Contact Page
+8. Add Project Page
+9.My Profile Page
 ## Register Page
 ### To add new user  
 This page consists of:
@@ -63,7 +70,7 @@ This page consists of:
 1. All important contacts saved 
 2. Update button allowing the user to update the information.
 
-## Project Page
+## Add Project Page
 ### To create new projects (available only after login)
 This page consists of -:
 1. A list of Labels and Textboxes to provide information regarding the project including:
