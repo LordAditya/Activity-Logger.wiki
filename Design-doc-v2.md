@@ -10,7 +10,7 @@ This Framework consists of 9 pages namely:
 6. Calendar Page
 7. My Contact Page
 8. Add Project Page
-9.My Profile Page
+9. My Profile Page
 ## Register Page
 ### To add new user  
 This page consists of:
