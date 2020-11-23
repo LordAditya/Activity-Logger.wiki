@@ -5,7 +5,7 @@ This Framework consists of 4 pages namely -: RegisterPage, Login Page, User Home
 
 ## Register Page
 ### To add new user  
-This page consists of -:
+This page consists of:
 1. A Text Box (Username) in which the user will enter his/her desired username.
 2. A Text Box (email address) in which the user will enter his/her email address.
 3. Another two text boxes in which the user enters his/her desired password and confirm it.
@@ -13,16 +13,24 @@ This page consists of -:
 
 ## Login Page
 ### For logging into the main interface
-This page consists of -:
+This page consists of:
 1. A Text Box (Enter Username) in which the user will enter his/her username.
 2. Another textbox in which the user enters the password.
 3. Login button to submit the information and log in.
 
 ## User Home Page
-This page consists of -:
+This page consists of:
 1. A Panel (left part of the screen) which shows Active and Closed Projects.
 2. A notification section (Right part of the screen). These notifications are about submission deadlines and updates.
 
+## All Projects Page
+### To see all running projects in the system (landing page after login)
+This page consists of:
+1. A list of Ongoing projects each project is displayed in form of cards.
+2. Each card contains information of:
+    * Project Name
+    * PI, CoPI
+    * Small Desciption
 ## Project Page
 This page consists of -:
 1. A button which allows the user to upload Reading Materials, Assignments, Assignment Submission.
