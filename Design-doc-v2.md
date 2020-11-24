@@ -58,11 +58,11 @@ This page consists of -:
 3. Button to add MoM and other files.
 4. List of all previously uploaded files with their descriptions.
 
-## Callender Page
-### A global calender (available only after login)
+## Calendar Page
+### A global calendar (available only after login)
 This page consists of:
 1. A calendar showing all previous and upcoming events.
-2. New event button to add new events to the calendar.
+2. New event button to add new events to the calendar, or meeting links.
 
 ## My contacts Page 
 ### A page for the user to store important contacts (available only after login)
