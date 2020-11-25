@@ -56,7 +56,8 @@ This page consists of -:
     * Funding amount and Sanction Amount
     * Description of the project.
 3. Button to add MoM and other files.
-4. List of all previously uploaded files with their descriptions.
+4. Button to Set new Deadline, which redirects to the calendar.
+5. List of all previously uploaded files with their descriptions.
 
 ## Calendar Page
 ### A global calendar (available only after login)
