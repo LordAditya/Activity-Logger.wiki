@@ -55,15 +55,16 @@ This page consists of -:
     * Start date of the project
     * Funding amount and Sanction Amount
     * Description of the project.
-3. Button to add MoM and other files.
-4. Button to Set new Deadline, which redirects to the calendar.
+3. Button to add Minutes of the Meeting and other files.
+4. Button to set new deadline, which redirects to the calendar.
 5. List of all previously uploaded files with their descriptions.
 
 ## Calendar Page
-### A global calendar (available only after login)
+### A Calendar (available only after login)
 This page consists of:
 1. A calendar showing all previous and upcoming events.
-2. New event button to add new events to the calendar, or meeting links.
+2. New event button to add new events to the calendar.
+3. Meeting links of the recorded video session can be provided.
 
 ## My contacts Page 
 ### A page for the user to store important contacts (available only after login)
