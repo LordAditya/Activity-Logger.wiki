@@ -70,9 +70,9 @@ This page consists of:
 ### A page for the user to store important contacts (available only after login)
 This page consists of:
 1. All important contacts saved 
-2. Update button allowing the user to update the information.
+2. Update button allowing the user to Update/Add new information.
 
-## Add Project Page
+## New Project Page
 ### To create new projects (available only after login)
 This page consists of -:
 1. A list of Labels and Textboxes to provide information regarding the project including:
@@ -84,7 +84,7 @@ This page consists of -:
     * Start date and End date of the project
 2. Add button to create the new project with given information.
 
-## MY Profile Page
+## My Profile Page
 ### To update the user's information (available only after login)
 This page consists of -:
 1. Information about the User Including:
